@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "neoforge_farwest_aloisama:block/deepslate_lead_ore"
+  }
+}

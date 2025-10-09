@@ -20,6 +20,12 @@ public class ModItems {
             new Item.Properties()
     );
 
+    public static final DeferredItem<BlockItem> DEEPSLATE_LEAD_ORE_BLOCK_ITEM = ITEMS.registerSimpleBlockItem(
+            "deepslate_lead_ore",
+            ModBlocks.DEEPSLATE_LEAD_ORE,
+            new Item.Properties()
+    );
+
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
     }

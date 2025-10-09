@@ -58,6 +58,7 @@ public class FarWestMod {
 
         if (event.getTabKey() == CreativeModeTabs.NATURAL_BLOCKS) {
             event.accept(ModItems.LEAD_ORE_BLOCK_ITEM);
+            event.accept(ModItems.DEEPSLATE_LEAD_ORE_BLOCK_ITEM);
         }
     }
 

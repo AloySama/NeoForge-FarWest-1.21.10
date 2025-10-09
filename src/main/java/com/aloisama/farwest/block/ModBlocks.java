@@ -13,6 +13,7 @@ public class ModBlocks {
             DeferredRegister.createBlocks(FarWestMod.MOD_ID);
 
     public static final DeferredBlock<Block> LEAD_ORE = LeadBlock.LEAD_ORE;
+    public static final DeferredBlock<Block> DEEPSLATE_LEAD_ORE = LeadBlock.DEEPSLATE_LEAD_ORE;
 
     public static void register(IEventBus eventBus) {
         BLOCKS.register(eventBus);
