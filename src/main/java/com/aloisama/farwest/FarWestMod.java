@@ -1,6 +1,7 @@
 package com.aloisama.farwest;
 
 import com.aloisama.farwest.block.ModBlocks;
+import com.aloisama.farwest.item.ModCreativeModeTabs;
 import com.aloisama.farwest.item.ModItems;
 import org.slf4j.Logger;
 
@@ -37,6 +38,7 @@ public class FarWestMod {
         // Do not add this line if there are no @SubscribeEvent-annotated functions in this class, like onServerStarting() below.
         NeoForge.EVENT_BUS.register(this);
 
+        ModCreativeModeTabs.register(modEventBus);
         ModBlocks.register(modEventBus);
         ModItems.register(modEventBus);
 
@@ -54,6 +56,7 @@ public class FarWestMod {
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
             event.accept(ModItems.LEAD_INGOT);
+            event.accept(ModItems.LEAD_RAW);
         }
 
         if (event.getTabKey() == CreativeModeTabs.NATURAL_BLOCKS) {

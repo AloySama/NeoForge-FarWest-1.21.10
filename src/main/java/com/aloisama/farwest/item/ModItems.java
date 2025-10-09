@@ -14,6 +14,8 @@ public class ModItems {
     public static final DeferredItem<LeadItem> LEAD_INGOT =
             ITEMS.registerItem("lead_ingot", LeadItem::new);
 
+    public static final DeferredItem<Item> LEAD_RAW = ITEMS.registerItem("lead_raw", Item::new);
+
     public static final DeferredItem<BlockItem> LEAD_ORE_BLOCK_ITEM = ITEMS.registerSimpleBlockItem(
             "lead_ore",
             ModBlocks.LEAD_ORE,

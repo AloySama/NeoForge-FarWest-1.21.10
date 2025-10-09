@@ -1,5 +1,8 @@
 {
-  "item.neoforge_farwest_aloisama.lead_ingot": "Lead ingot",
-  "block.neoforge_farwest_aloisama.lead_ore": "Lead ore",
-  "block.neoforge_farwest_aloisama.deepslate_lead_ore": "Deepslate lead ore"
+  "item.neoforge_farwest_aloisama.lead_ingot": "Lead Ingot",
+  "item.neoforge_farwest_aloisama.lead_raw": "Raw Lead",
+  "block.neoforge_farwest_aloisama.lead_ore": "Lead Ore",
+  "block.neoforge_farwest_aloisama.deepslate_lead_ore": "Deepslate Lead Ore",
+  "creativetab.neoforge_farwest_aloisama.lead_item": "Lead Items",
+  "creativetab.neoforge_farwest_aloisama.lead_block": "Lead Blocks"
 }
