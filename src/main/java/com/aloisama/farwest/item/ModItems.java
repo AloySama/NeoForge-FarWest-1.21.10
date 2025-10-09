@@ -1,6 +1,8 @@
 package com.aloisama.farwest.item;
 
 import com.aloisama.farwest.FarWestMod;
+import com.aloisama.farwest.block.ModBlocks;
+import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -11,6 +13,12 @@ public class ModItems {
 
     public static final DeferredItem<LeadItem> LEAD_INGOT =
             ITEMS.registerItem("lead_ingot", LeadItem::new);
+
+    public static final DeferredItem<BlockItem> LEAD_ORE_BLOCK_ITEM = ITEMS.registerSimpleBlockItem(
+            "lead_ore",
+            ModBlocks.LEAD_ORE,
+            new Item.Properties()
+    );
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
